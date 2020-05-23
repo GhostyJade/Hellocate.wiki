@@ -1,0 +1,1 @@
+Welcome to Hellocate wiki!

@@ -1,2 +1,2 @@
 Welcome to Hellocate wiki!
-- [Routes](../Routes)
+- [Routes](./Routes)

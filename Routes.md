@@ -1,0 +1,80 @@
+# Routes:
+
+### User
+- Registration: **POST /api/v1/users**
+
+    body:
+    ``` JSON
+    {
+        "data": {
+            "username": ":username",
+            "usrPassword": ":password"
+        }
+    }
+    ```
+
+- Login: **POST /api/v1/users/:username**
+
+    body:
+    ``` JSON
+    {
+        "password": ":usrPassword"
+    }
+    ```
+
+### Ambient
+
+- Add new ambient: **POST /api/v1/ambients/:username**
+
+body: 
+    ``` JSON
+    {
+        "data": {
+            "name": "ambientName"
+        }
+    }
+    ```
+
+- Get all user's ambients: 
+**GET /api/v1/ambients/:username**
+
+- Delete ambient: **DELETE /api/v1/ambients/:username**
+
+body: 
+    ``` JSON
+    {
+        "data": {
+            "key": "ambientKey"
+        }
+    }
+    ```
+
+- Update ambient name: **PUT /api/v1/ambients/:username**
+
+    body: 
+    ``` JSON
+    {
+        "data": {
+            "key": "ambientKey",
+            "name": "newname"
+        }
+    }
+    ```
+
+
+### Room
+
+- Add new room: **POST /api/v1/rooms/:username/**
+
+    body:
+    ``` JSON 
+    {
+        "data": {
+            "key": "ambientKey",
+            "room": {
+                "name": "roomName",
+                "icon": "iconName"
+            }
+        }
+    }
+    ```

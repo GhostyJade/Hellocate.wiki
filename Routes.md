@@ -26,7 +26,7 @@
 
 - Add new ambient: **POST /api/v1/ambients/:username**
 
-body: 
+    body: 
     ``` JSON
     {
         "data": {

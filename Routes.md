@@ -78,3 +78,4 @@ body:
         }
     }
     ```
+- Get user's ambients and rooms: **GET /api/v1/rooms/:username**

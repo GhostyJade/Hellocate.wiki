@@ -98,8 +98,8 @@
     ``` JSON
     {
         "data": {
-          "ambientKey": "-M7xpdXAKzE7Xb8WLiFA",
-          "roomKey": "-M85C-g7pvvivIn53wk-",
+          "ambientKey": "existingAmbientKey",
+          "roomKey": "existingRoomKey",
           "room": {
             "name": "newName",
             "icon": "newIconName"

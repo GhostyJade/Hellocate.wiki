@@ -40,7 +40,7 @@ body:
 
 - Delete ambient: **DELETE /api/v1/ambients/:username**
 
-body: 
+    body: 
     ``` JSON
     {
         "data": {

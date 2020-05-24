@@ -91,3 +91,19 @@
         }
     }
     ```
+
+- Update room data: **PUT /api/v1/rooms/:username/**
+
+    body:
+    ``` JSON
+    {
+        "data": {
+          "ambientKey": "-M7xpdXAKzE7Xb8WLiFA",
+          "roomKey": "-M85C-g7pvvivIn53wk-",
+          "room": {
+            "name": "newName",
+            "icon": "newIconName"
+          }
+        }
+    }
+    ```

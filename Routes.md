@@ -79,3 +79,15 @@
     }
     ```
 - Get user's ambients and rooms: **GET /api/v1/rooms/:username**
+
+- Delete room: **DELETE /api/v1/rooms/:username**
+
+    body: 
+    ``` JSON
+    {
+        "data": {
+            "ambientKey": "ambientKey",
+            "roomKey": "roomKey"
+        }
+    }
+    ```

@@ -8,7 +8,7 @@
     {
         "data": {
             "username": ":username",
-            "usrPassword": ":password"
+            "usrPassword": "password"
         }
     }
     ```

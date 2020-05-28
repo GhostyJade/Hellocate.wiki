@@ -107,3 +107,20 @@
         }
     }
     ```
+
+### Items:
+
+- Add new Item: **POST /api/v1/items/:username**
+    body:
+    ``` JSON
+    {
+        "data": {
+            "ambientKey": "",
+            "roomKey": "",
+            "item": {
+                "name": "itemName",
+                "description": "itemDescription",
+                "color": "#colorValue"
+            }
+         }
+    }

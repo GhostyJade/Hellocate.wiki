@@ -115,12 +115,22 @@
     ``` JSON
     {
         "data": {
-            "ambientKey": "",
-            "roomKey": "",
+            "ambientKey": "existingAmbientKey",
+            "roomKey": "existingRoomKey",
             "item": {
                 "name": "itemName",
                 "description": "itemDescription",
                 "color": "#colorValue"
             }
+         }
+    }
+
+- Get Items in a specified Ambient and Room: **POST /api/v1/items/:username/list**
+    body:
+    ``` JSON
+    {
+        "data": {
+            "ambientKey": "existingAmbientKey",
+            "roomKey": "existingRoomKey"
          }
     }
